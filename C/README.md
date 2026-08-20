@@ -2,6 +2,7 @@
 
 | Name  | Level | Date  | Link to Kata description
 |-------|-------|-------|-------------------------
+| [Reversed Strings](/C/reversed_strings.c) | 8 kyu | 20-08-2026 | [link](https://www.codewars.com/kata/5168bb5dfe9a00b126000018/c)
 | [Find the missing letter](/C/find_the_missing_letter.c) | 6 kyu | 11-05-2026 | [link](https://www.codewars.com/kata/5839edaa6754d6fec10000a2)
 | [Well efficiency calculator](/C/well_efficiency_calculator.c) | 6 kyu | 14-04-2026 | [link](https://www.codewars.com/kata/5649b9f069dacef88400005e/)
 | [Braking well](/C/braking_well.c) | 6 kyu | 13-04-2026 | [link](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/)
